@@ -2,7 +2,7 @@ import threading
 import requests
 import random
  
-url = "https://www.miahona.com"
+url = "https://" #put th desired url here
 user_agents = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
